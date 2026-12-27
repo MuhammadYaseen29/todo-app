@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Todo App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>My Todo App</h1>
+
+        <!-- Task Statistics -->
+        <div class="stats">
+            <div class="stat-box">
+                <h3 id="totalTasks">0</h3>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 id="completedTasks">0</h3>
+                <p>Completed</p>
+            </div>
+
+            <div class="stat-box">
+                <h3 id="pendingTasks">0</h3>
+                <p>Pending</p>
+            </div>
+        </div>
+
+        <!-- Add Task Section -->
+        <div class="input-area">
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task..."
+            >
+
+            <button id="addBtn">Add Task</button>
+        </div>
+
+        <!-- Active Tasks -->
+        <h2>My Tasks</h2>
+        <ul id="taskList"></ul>
+
+        <!-- Recently Deleted Section -->
+        <div class="trash-section">
+            <h2>Recently Deleted</h2>
+
+            <ul id="trashList"></ul>
+
+            <button id="emptyTrashBtn">Empty Trash</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
