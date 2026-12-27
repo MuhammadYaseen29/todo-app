@@ -62,6 +62,10 @@ git clone https://github.com/MuhammadYaseen29/todo-app.git
 
 GitHub: [MuhammadYaseen29](https://github.com/MuhammadYaseen29)
 
+## 🌐 Live Demo
+
+**Try the Todo App here:**  
+https://muhammadyaseen29.github.io/todo-app/
 ---
 
 ⭐ If you like this project, consider giving it a star!
